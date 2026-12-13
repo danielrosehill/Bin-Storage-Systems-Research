@@ -29,7 +29,6 @@ specialist or B2B suppliers (see [`suppliers-israel.md`](suppliers-israel.md), [
 - **Max Stock:** small cheap boxes (₪15.90) and a 45 cm wall shelf (₪20.90). No open-front bins, pegboards or Euroboxes confirmed.
 - **Kravitz, Office Depot, Shufersal, Toolshop/Kopel, Golf/Kitan, Hamashbir, Super-Pharm, KSP, Ivory:** nothing relevant found.
   Kravitz and Office Depot blocked fetching, so they are *untested*, not confirmed empty.
-- **ACE / Home Center:** see below.
 
 ## Online-only sellers seen along the way
 
@@ -37,3 +36,19 @@ specialist or B2B suppliers (see [`suppliers-israel.md`](suppliers-israel.md), [
 - **Saiktiv**, metal tool board, 100 x 50 cm, ₪179 (see [`pegboard-sourcing.md`](pegboard-sourcing.md)).
 - **Euroboxes 60 x 40:** wholesale-trading.co.il (mesh, 21 cm high, ₪43), master-tools.co.il (folding, ₪79), drtools.co.il (32 cm high, ₪186.56).
   Compactus is the Fami Eurobox importer (B2B, quote only).
+
+## ACE and Home Center (checked in a real browser, 2026-12-13)
+
+Neither chain had anything for: לוח לובר, לוח מחורר, פגבורד, מסילה לתליה, אחסוניות ליקוט, ארגז יורו, Raaco, פלסטארט.
+**Neither sells louvre panels, bin rails, metal pegboards, Euroboxes or Israeli picking bins.**
+
+**Home Center**
+- FIXER foldable metal shelving, 3 shelves, 20 kg per shelf, on wheels: ₪99.9 (4 shelves ₪119.9). No height listed; this is the only candidate for a short unit that bins sit on. [link](https://www.homecenter.co.il/products/1746430725727)
+- ELEMENT SYSTEM shelf rails, pair of 200 cm, white: ₪110.9. Twin-slot track. The profile is unchecked; a lip might hook over the track edge. [link](https://www.homecenter.co.il/products/8081807970)
+- BURG floating shelf: 3.8 cm thick, so it is too thick for the lip and bins can only sit on it. ₪39.9-99.9.
+- Lidded boxes only (KIS 60 L ₪49.9, PARAGON 65 L 595x400x365 ₪49.9); none of them is a Eurobox.
+- ARPO galvanised shelving 140x70x30 cm, ₪49: cheap, but too tall for the top of the office unit.
+
+**ACE**
+- Gardentop 4-shelf riveted metal unit ₪119 ([4469750](https://www.ace.co.il/4469750)); Homax kitchen shelf ₪211; Keter cabinets ₪459.
+- Tool organisers (Dewalt TSTAK, MJ trays) are cases, not hanging bins.
