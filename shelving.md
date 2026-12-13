@@ -31,3 +31,14 @@ above the unit give two shelf levels and are fixed by design.
 - Israeli sources: bigdayavoda (10 magnetic holders ₪129.99) and Metrotec (Edikio 8/12 cm holders, quote). Large 80 × 300 mm holders
   (Orgatex) are imported from Germany.
 - Stickers peel off polypropylene bins. Paint marker or stencilled lettering lasts.
+
+## Slatwall as the base layer ("flat wall, then rail, then bins")
+
+Checked 2026-12-13. In Israel slatwall is a shop-fitting product: MDF sheets **122 x 244 x 1.9 cm, about ₪700 + VAT** (~₪235/m²).
+Parienti Center, display.co.il and Arizon sell it; Arizon offers white, oak or grey and groove pitches of 7.5, 10 or 15 cm.
+Glmr makes MDF slatwall with aluminium inserts (quote only). Smaller sheets weren't found, so cut to size.
+
+There's **no dedicated slatwall bin rail**. Akro-Mils 30111/30112 adapters fit AkroBins on 3-inch US slatwall only, and StoreWALL bins fit only its own
+L-slot. For hang-lip bins, screw a flat rail (steel or aluminium flat bar or angle, edge under 2.5 cm, standing off the wall) onto the slatwall
+or onto a plywood backer. The slatwall adds flexibility for hooks; a plain painted plywood board with rails does the bin job for less money.
+US PVC garage slatwall (Proslat, Storewall, Flow Wall) wasn't found for sale in Israel.

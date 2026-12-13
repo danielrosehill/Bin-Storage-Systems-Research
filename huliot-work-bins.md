@@ -30,3 +30,23 @@ Birgei HaDarom no. 3 is 145 × 240 × 130 mm, and Keter no. 4 is 10 × 16.86 × 
 
 Related Huliot products: the G1/G2 multi-drawer units (רב תא, sold by aspaka.co.il and OFEX). OFEX also sells 60 cm and 116 cm wall racks
 for the multi-drawer units. Those racks are not for WORK bins.
+
+## The Huliot rail ("מתלה לרב-תא חוליות"): probably NOT for WORK bins (checked 2026-12-13)
+
+Sold in Israel in 60, 116 and 200 cm lengths:
+
+| Seller | Price | Link |
+|---|---|---|
+| OFEX | 60 cm ₪135, 116 cm ₪210, ex VAT, ₪300 minimum order | [60 cm](https://ofex.co.il/products/5810), [116 cm](https://ofex.co.il/products/5811) |
+| Birgei Hadarom | 116 cm ₪263; 200 cm ₪359 (out of stock) | |
+| Brandtools (ROHER, maker part numbers 2060019 / 2060020) | 60 cm ₪218; 116 cm ₪284 | |
+
+None of these listings gives the profile, colour, hole spacing or load. **Every listing says the rail is for רב-תא, Huliot's multi-compartment
+Multistore units, not for WORK bins.** Huliot's patent [US 8,714,372](https://patents.google.com/patent/US8714372B2/en) explains how it works:
+
+- The rail is an **extruded aluminium U-channel** with a front slot.
+- The *unit* is fixed with stud fasteners pushed through keyhole slots in its back wall, and the studs slide into the channel.
+- The patent says only that rails "can be directly wall mounted"; it gives no fixing spacing.
+
+A WORK bin hangs by a rear lip, not by keyholes, so it probably won't hang on this rail. It *might* hook over the channel's top edge, if
+that edge is thinner than the lip gap. Ask Logistiplast or test one before buying. No Huliot or Logistiplast louvre panel was found.
