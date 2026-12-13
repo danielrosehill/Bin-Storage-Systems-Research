@@ -41,3 +41,23 @@ No panel above has a top edge or rail that a rear bin lip is known to fit. Wall 
 bott sells a perfo-to-louvre adapter and a bin rail for its 38 mm system. See [`mounting-patterns.md`](mounting-patterns.md).
 
 Not checked: Zap, KSP, Kingston, Würth, Uline, RS Israel, Manutan.
+
+## Update 2026-12-13 (second pass)
+
+- **Spec split within the "38 mm" family:** Kappes RasterPlan, Fami, Rinot and Lochwand24 Kombi use 10 x 10 mm holes on 38 mm. bott perfo
+  and kaiserkraft/eurokraft use **9.2 x 9.2 mm on 38.1 mm**, and Treston uses 9 x 9 on 38. Hooks generally cross over, but over a long span the
+  pitch drifts, so use one maker per wall (inferred).
+- **Rinot** also sells hook kits (11 / 20 / 46 hooks) and a 500 mm panel. Phone 077-997-9898.
+- **bott perfo** (Shimron, Israeli importer): 457 x 495 / 991 mm, 0.9 mm steel per an eBay listing; quote only.
+- **Lochwand24.de prices:** Werkzeug-Lochwand 456 mm high, widths 493 / 987 / 1177 / 1482 mm at €34 / 48 / 66 / 119. RasterPlan 450 x 500-2000 mm
+  €46-180. Israel isn't in its shipping-country list.
+- **kaiserkraft export:** eurokraft pro panels 457 mm high, 533-2019 mm wide, €56-205, RAL 7035 available, hook sets from €69.90. Ex VAT,
+  €500 minimum, business customers only.
+
+## Bin rails for open-front bins (Israel)
+
+- **OFEX (ofex.co.il):** Huliot rack (ROHER TOOLS) 60 cm ₪135, 116 cm ₪210 ex VAT, minimum ₪300 per brand. It is documented for Huliot
+  multi-compartment units; whether it fits WORK bins is unverified.
+- **Logistiplast** (the Huliot owner, 03-6889980): its site says WORK bins hang "on panels/rails" but lists no rail. Ask for it.
+- **BITO louvre rail 16/1:** 1126 mm, galvanised, €12.36 (esd.equipment), documented for BITO bins only.
+- **RS PRO louvre panel 0231383:** 457 x 946 mm, grey mild steel, made for Linbin-type bins. RS Israel quoted ₪440 + VAT on 2026-12-13.
