@@ -17,6 +17,7 @@ Prices and stock were checked on the dates given. They go stale, so re-check bef
 | [`mounting-patterns.md`](mounting-patterns.md) | Pegboard (US 1 in, Euro 38 mm, SKÅDIS), louvre panels, bin rails, slatwall, slotted uprights, Wall Control, French cleat, gridwall: geometry, and which adapters link them |
 | [`pegboard-sourcing.md`](pegboard-sourcing.md) | Industrial steel pegboard (~60 x 120 cm): US 1-inch vs Euro 38 mm, and who sells each in Israel or ships there |
 | [`totes-pallets-and-bin-sizes.md`](totes-pallets-and-bin-sizes.md) | Euro 600 x 400 module and KLT heights, how totes fill EUR / ISO / US GMA pallets, US vs Euro tote mismatch, stack vs nest vs ALC, parts-bin size families, and what "hopper", "Magnum" and "picking bin" actually mean |
+| [`load-ratings.md`](load-ratings.md) | How much louvre panels, rails and bins are rated to carry, wall anchors, leverage, and child-pull safety |
 | [`retail-chains-israel.md`](retail-chains-israel.md) | What IKEA, ACE, Home Center, Fox Home, Max Stock and the others sell that can hold bins |
 
 ## The short version
